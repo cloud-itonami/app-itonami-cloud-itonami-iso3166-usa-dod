@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-iso3166--v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIso3166UsaDod",
+  "ontologySha256": "b62aeae4125f4233a1d7f9ada00e896a4c28e93cb2f5fb03125532c3c786d94b",
+  "ontologyMetadataSha256": "fec4b16a62fc33b94284a1c7d1e9a6569e53aa5f1433f565bb20f5e6460fcee7",
+  "sdkTreeSha256": "24837f5b53f9d08d4ae9d3dba21ac999139b516b2888c8ef4767f3d6df08983f",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "8827149ff78ec3278e24d2c1f9ed2c2cddc5ae50f3490a7ea0f10362bdad3ee4"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "2451d52e45e37b13f7a2028a4e6b21fd581aef48541e373df488bdf9e3b1c607"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "21273fb404923e9b915c21e00765641d5f4f07bfb2f509232b189349ee1d4975"
+    },
+    {
+      "path": "sdk/ontology/actions/acknowledgeGovernorDirective.ts",
+      "sha256": "92d2dc4140f9528c0f341dbf9631108c7a3ef9474ee130392994e1b2841b6311"
+    },
+    {
+      "path": "sdk/ontology/actions/advanceCompliancePhase.ts",
+      "sha256": "17bb8d635b31f04ed8784e4a5c984acea6acd526007d295586d600b869b5397a"
+    },
+    {
+      "path": "sdk/ontology/actions/fileFacilitySecurityApplication.ts",
+      "sha256": "5f2b45ded6fc17632f4d4c8b3007f6770016547ce7c781a69d0f6e038927f512"
+    },
+    {
+      "path": "sdk/ontology/actions/registerDfarsRequirement.ts",
+      "sha256": "b68aad019c1fbdd8e079f161f2dde4628b38011e908825c6eebd0005dbefa876"
+    },
+    {
+      "path": "sdk/ontology/actions/submitCmmcEvidence.ts",
+      "sha256": "9d95cc42cb2e5fe6b2587e78733889681ea04520691fa10799b2a65e2f454ef1"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "4ccc7da11c0b720e9db0e87c9348c6c08f69a0dbe30c59aa1433622b23c8c019"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "74b0ee9d913bf49dc4e0e8c6dfbe6332ed1e8d78ded5cdaabac6e0ef99a25cdf"
+    },
+    {
+      "path": "sdk/ontology/objects/CmmcEvidence.ts",
+      "sha256": "409eb6126e753161a1f76ee690260832f5b470839d60a38ded32aaafb677e1a6"
+    },
+    {
+      "path": "sdk/ontology/objects/CompliancePhase.ts",
+      "sha256": "f0318a95cd23367f776544a7f23af5773465f3faec49bbd9cb004ad29d4802f9"
+    },
+    {
+      "path": "sdk/ontology/objects/DefenseContract.ts",
+      "sha256": "6b071cf07ef8eaf726c981e7877546b96b0a87ad82720e574a0870b0ac6a0b41"
+    },
+    {
+      "path": "sdk/ontology/objects/DfarsRequirement.ts",
+      "sha256": "b90e2c94b283223f63f1a2b2e8c50cf453edc442cc7201c3589bb87b1ffff152"
+    },
+    {
+      "path": "sdk/ontology/objects/FacilitySecurityRecord.ts",
+      "sha256": "40ebd2d5a5586eed95e87b91a5d779217c003721f462b5e588b8b19342c2db6c"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorDirective.ts",
+      "sha256": "23fb83ebd2140436d3f89631c55071912c4ec3ab6534a05f3cfc74a2ba44fd95"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
