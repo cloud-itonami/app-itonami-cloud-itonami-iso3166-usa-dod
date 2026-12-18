@@ -1,11 +1,33 @@
 export const REPO_FULL_NAME = "cloud-itonami/app-itonami-cloud-itonami-iso3166-usa-dod" as const;
 export const ONTOLOGY_RID = "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-iso3166--v1" as const;
-export const ONTOLOGY_NAMESPACE = "cloud.itonami.dodcompliancegovernor" as const;
+export const ONTOLOGY_NAMESPACE = "cloud.itonami.iso3166usadod" as const;
 export const ONTOLOGY_API_NAME = "cloudItonamiAppItonamiCloudItonamiIso3166UsaDod" as const;
-export const ONTOLOGY_DISPLAY_NAME = "DoD Compliance Governor Ontology" as const;
-export const ONTOLOGY_SUMMARY = "Ontology for navigating DFARS, CMMC, and DCSA/NISP compliance requirements for U.S. Department of Defense defense-procurement contracts." as const;
-export const INTERFACE_API_NAME = "DomainGovernedArtifact" as const;
-export const SDK_PACKAGE_NAME = "@itonami/dod-compliance-governor-osdk/1" as const;
+export const ONTOLOGY_DISPLAY_NAME = "ISO3166-USA-DOD Canonical Taxonomy" as const;
+export const ONTOLOGY_SUMMARY = "ISO3166-USA-DOD: cloud-itonami-iso3166-usa-dod" as const;
+export const INTERFACE_API_NAME = "gov.DomainGovernedArtifact" as const;
+export const CROSS_ONTOLOGY_MODE = true as const;
+export const ONTOLOGY_VERIFICATION_STATE = "confirmed" as const;
+export const CANONICAL_PARENT_OBJECT = "oac.BunruiTaikeiScheme" as const;
+export const CANONICAL_PARENT_INTERFACE = "oac.KuniChiikiBunrui" as const;
+export const IMPORTED_ONTOLOGY_REFS = ["west-manifest.governance-core (gov.DomainGovernedArtifact, gov.RepositoryAnchor)","itonami.oac.keisan.shushu (oac.BunruiTaikeiScheme)"] as const;
+export const CROSS_ONTOLOGY_LINKS = [
+  {
+    "apiName": "iso3166UsaDodToRepositoryAnchor",
+    "fromObject": "Iso3166UsaDodSchemeEntry",
+    "targetObject": "gov.RepositoryAnchor",
+    "targetOntology": "west-manifest.governance-core",
+    "foreignKey": "repositoryAnchorId"
+  },
+  {
+    "apiName": "iso3166UsaDodToCanonicalParent",
+    "fromObject": "Iso3166UsaDodSchemeEntry",
+    "targetObject": "oac.BunruiTaikeiScheme",
+    "targetOntology": "itonami.oac.keisan.shushu",
+    "foreignKey": "canonicalTargetId"
+  }
+] as const;
+export const MD_DOCS_INDEXED = 7 as const;
+export const SDK_PACKAGE_NAME = "@itonami/iso3166-usa-dod-osdk/1" as const;
 export const GREEN_CROSS_ADR = "ADR-2608130100" as const;
 export const CREDENTIAL_CARDS_ADR = "ADR-0093" as const;
 export const RESERVED_YATAVERSE_PORT = 8788 as const;
@@ -17,33 +39,23 @@ export const GOVERNANCE_STATUSES = ["admitted", "passed", "recorded", "blocked"]
 export type GovernanceStatus = (typeof GOVERNANCE_STATUSES)[number];
 
 export const OBJECT_TYPE_PRIMARY_KEYS = {
-  "DefenseContract": "entityId",
-  "DfarsRequirement": "entityId",
-  "CmmcEvidence": "entityId",
-  "FacilitySecurityRecord": "entityId",
-  "CompliancePhase": "entityId",
-  "GovernorDirective": "entityId"
+  "Iso3166UsaDodSchemeEntry": "schemeEntryId",
+  "Iso3166UsaDodConceptNode": "conceptNodeId",
+  "Iso3166UsaDodCrosswalkEdge": "crosswalkEdgeId",
+  "Iso3166UsaDodReceipt": "receiptId"
 } as const;
 export const ACTION_BINDINGS = {
-  "register-dfars-requirement": {
-    "objectType": "DfarsRequirement",
-    "primaryKey": "entityId"
+  "confirm-taxonomy-scheme": {
+    "objectType": "Iso3166UsaDodSchemeEntry",
+    "primaryKey": "schemeEntryId"
   },
-  "submit-cmmc-evidence": {
-    "objectType": "CmmcEvidence",
-    "primaryKey": "entityId"
+  "register-concept-node": {
+    "objectType": "Iso3166UsaDodConceptNode",
+    "primaryKey": "conceptNodeId"
   },
-  "advance-compliance-phase": {
-    "objectType": "CompliancePhase",
-    "primaryKey": "entityId"
-  },
-  "file-facility-security-application": {
-    "objectType": "FacilitySecurityRecord",
-    "primaryKey": "entityId"
-  },
-  "acknowledge-governor-directive": {
-    "objectType": "GovernorDirective",
-    "primaryKey": "entityId"
+  "record-crosswalk-edge": {
+    "objectType": "Iso3166UsaDodCrosswalkEdge",
+    "primaryKey": "crosswalkEdgeId"
   }
 } as const;
 export type ActionApiName = keyof typeof ACTION_BINDINGS;
