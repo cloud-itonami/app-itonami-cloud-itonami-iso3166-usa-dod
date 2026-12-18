@@ -1,22 +1,16 @@
-export {
-  acknowledgeGovernorDirective,
-  advanceCompliancePhase,
-  fileFacilitySecurityApplication,
-  registerDfarsRequirement,
-  submitCmmcEvidence,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  CmmcEvidence,
-  CompliancePhase,
-  DefenseContract,
-  DfarsRequirement,
-  FacilitySecurityRecord,
-  GovernorDirective,
+  RepositoryAnchor,
+  Iso3166UsaDodConceptNode,
+  Iso3166UsaDodCrosswalkEdge,
+  Iso3166UsaDodReceipt,
+  Iso3166UsaDodSchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
